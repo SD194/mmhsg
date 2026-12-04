@@ -29,21 +29,21 @@ window.SITE_CONTENT = {
   // Events disappear from the site once they have ended.
   events: [
     {
-      id: 'first-meetup-2026-10-25',
-      title: 'Come meet the community',
-      startsAt: '2026-10-25T16:00:00+05:30',
-      endsAt: '2026-10-25T18:00:00+05:30', // assumed 2 hours: change if needed
-      location: 'KMC Greens, Manipal',
+      id: 'fourth-meetup-2026-12-06',
+      title: "Let's sit together",
+      startsAt: '2026-12-06T16:00:00+05:30',
+      endsAt: '2026-12-06T18:00:00+05:30',
+      location: 'KMC Food Court, Manipal',
       isOnline: false,
       category: 'meetup',
       description:
-        'Our first community meetup, for anyone with ADHD or who thinks a little differently. ' +
-        'A relaxed, informal gathering. No pressure to speak or participate beyond what feels comfortable. ' +
-        'If it rains we move to KMC Food Court, confirmed in the WhatsApp community on the day.',
-      poster: 'images/meetup-poster.jpeg',
+        'Our fourth community meetup, for anyone with ADHD or who thinks a little differently. ' +
+        'Come say hi, no pressure to speak or participate beyond what feels comfortable. ' +
+        'About two hours, drop in for as long as you like.',
+      poster: 'images/meet-4.jpeg',
       posterAlt:
-        'Poster for the first MMHSG community meetup. Come meet the community. For anyone with ADHD or who thinks a little differently. ' +
-        'Sunday 25 October, 4:00 PM, KMC Greens (KMC Food Court if it rains, confirmed on the day).',
+        'Poster for the fourth MMHSG community meetup. Let’s sit together. For anyone with ADHD or who thinks a little differently. ' +
+        'Sunday, 6 December, 4:00 PM to 6:00 PM at KMC Food Court.',
     },
     // {
     //   id: 'example-001',
